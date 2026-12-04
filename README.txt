@@ -1,4 +1,4 @@
-ROUGE NOIR — maquette statique
+TAPA — maquette statique
 ==============================
 
 Fichiers :
